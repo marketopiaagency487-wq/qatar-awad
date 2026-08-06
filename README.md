@@ -2,7 +2,7 @@
 
 ## قبل الرفع على Vercel — شيك ليست
 
-1. **الصور** — انسخ الصور من مشروعك القديم لـ `public/images/`:
+1. **الصور** — ✅ متحططة من البروشور جاهزة في `public/images/`. الأسماء المطلوبة لو حبيت تبدل أي صورة: — انسخ الصور من مشروعك القديم لـ `public/images/`:
    - `hero.jpg` (خلفية الهيرو)
    - `gallery-tower-marina.jpg`
    - `gallery-coastline.jpg`
@@ -12,7 +12,7 @@
    - `gallery-alam-al-roum-aerial.jpg`
 
 2. **Web3Forms** — في `app/page.tsx` أعلى الملف:
-   - `WEB3FORMS_KEY` → حط الـ Access Key بتاعك
+   - `WEB3FORMS_KEY` → ✅ متحطط (6a5fac9a-...)
 
 3. **Google Ads** — في `lib/tracking.ts`:
    - `GOOGLE_ADS_ID` → AW-XXXXXXXXXX بتاعك

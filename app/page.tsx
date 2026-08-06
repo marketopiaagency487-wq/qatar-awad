@@ -14,7 +14,7 @@ const WA_TEXT = encodeURIComponent(
 );
 const WA_LINK = `https://wa.me/${WA_NUMBER}?text=${WA_TEXT}`;
 /* TODO: حط الـ Web3Forms Access Key بتاعك هنا */
-const WEB3FORMS_KEY = "YOUR-WEB3FORMS-ACCESS-KEY";
+const WEB3FORMS_KEY = "6a5fac9a-6757-47c9-ae6b-a38999b52033";
 const START_PRICE = "15,000,000";
 
 /* الداتا */
