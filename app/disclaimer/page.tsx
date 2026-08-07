@@ -50,7 +50,7 @@ export default function DisclaimerPage() {
       <h2>التواصل</h2>
       <p>
         لأي استفسار أو تصحيح معلومة، تواصل معنا على{" "}
-        <a href="tel:+201096988666" style={{ color: "var(--gold)", fontWeight: 700 }}>01096988666</a>.
+        <a href="tel:+201002717977" style={{ color: "var(--gold)", fontWeight: 700 }}>01002717977</a>.
       </p>
 
       <a href="/" className="back-home">← الرجوع للصفحة الرئيسية</a>
