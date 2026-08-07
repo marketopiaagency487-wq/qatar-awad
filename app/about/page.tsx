@@ -39,7 +39,7 @@ export default function AboutPage() {
       <h2>تواصل معنا</h2>
       <p>
         للاستفسار أو طلب الأسعار، يمكنك التواصل عبر النموذج في الصفحة الرئيسية، أو الاتصال
-        المباشر على <a href="tel:+201096988666" style={{ color: "var(--gold)", fontWeight: 700 }}>01096988666</a>.
+        المباشر على <a href="tel:+201096988666" style={{ color: "var(--gold)", fontWeight: 700 }}>01002717977</a>.
       </p>
 
       <a href="/" className="back-home">← الرجوع للصفحة الرئيسية</a>
