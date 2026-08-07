@@ -6,9 +6,9 @@ import { trackFormLead, trackWhatsApp, trackCall } from "@/lib/tracking";
 /* ─────────────────────────────────────────────
    الثوابت — عدّل هنا فقط
    ───────────────────────────────────────────── */
-const PHONE_DISPLAY = "01096988666";
-const PHONE_INTL = "+201096988666";
-const WA_NUMBER = "201096988666";
+const PHONE_DISPLAY = "01002717977";
+const PHONE_INTL = "+201002717977";
+const WA_NUMBER = "201002717977";
 const WA_TEXT = encodeURIComponent(
   "أريد الاستفسار عن مشروع علم الروم Alam Al Roum — الأسعار والوحدات المتاحة"
 );
