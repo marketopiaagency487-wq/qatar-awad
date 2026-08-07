@@ -52,7 +52,7 @@ export default function PrivacyPage() {
       <h2>التواصل بخصوص الخصوصية</h2>
       <p>
         لأي استفسار متعلق بخصوصية بياناتك، تواصل معنا على{" "}
-        <a href="tel:+201096988666" style={{ color: "var(--gold)", fontWeight: 700 }}>01096988666</a>.
+        <a href="tel:+201002717977" style={{ color: "var(--gold)", fontWeight: 700 }}>01002717977</a>.
       </p>
 
       <a href="/" className="back-home">← الرجوع للصفحة الرئيسية</a>
