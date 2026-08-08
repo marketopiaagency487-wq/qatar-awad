@@ -6,9 +6,9 @@ import { trackFormLead, trackWhatsApp, trackCall } from "@/lib/tracking";
 /* ─────────────────────────────────────────────
    الثوابت — عدّل هنا فقط
    ───────────────────────────────────────────── */
-const PHONE_DISPLAY = "01096988666";
-const PHONE_INTL = "+201096988666";
-const WA_NUMBER = "201096988666";
+const PHONE_DISPLAY = "01002717977";
+const PHONE_INTL = "+201002717977";
+const WA_NUMBER = "201002717977";
 const WA_TEXT = encodeURIComponent(
   "أريد الاستفسار عن مشروع علم الروم Alam Al Roum — الأسعار والوحدات المتاحة"
 );
@@ -150,8 +150,22 @@ function LeadForm({ id, withBudget = false }: { id: string; withBudget?: boolean
           name="phone"
           type="tel"
           required
-          placeholder="01xxxxxxxxx"
-          pattern="01[0-9]{9}"
+          placeholder="01xxxxxxxxx أو +9745xxxxxxx"
+          pattern="(\+|00)?[0-9][0-9\s\-]{7,15}"
+          title="اكتب رقم صحيح — مصري أو دولي، مثال: 01xxxxxxxxx أو +9745xxxxxxx"
+          dir="ltr"
+          style={{ textAlign: "right" }}
+        />
+      </div>
+      <div className="field">
+        <label htmlFor={`${id}-phone2`}>رقم واتساب / رقم إضافي (اختياري)</label>
+        <input
+          id={`${id}-phone2`}
+          name="whatsapp_phone"
+          type="tel"
+          placeholder="لو رقم الواتساب مختلف اكتبه هنا"
+          pattern="(\+|00)?[0-9][0-9\s\-]{7,15}"
+          title="اكتب رقم صحيح — مصري أو دولي"
           dir="ltr"
           style={{ textAlign: "right" }}
         />

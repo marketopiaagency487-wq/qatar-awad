@@ -6,7 +6,7 @@ export const metadata: Metadata = {
 };
 
 const WA_LINK =
-  "https://wa.me/201096988666?text=" +
+  "https://wa.me/201002717977?text=" +
   encodeURIComponent(
     "أريد الاستفسار عن مشروع علم الروم Alam Al Roum — الأسعار والوحدات المتاحة"
   );
